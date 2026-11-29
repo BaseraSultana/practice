@@ -259,3 +259,4 @@ def missing_num(numbers):
 # and
 # if
 # not
+# nor
