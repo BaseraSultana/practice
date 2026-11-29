@@ -263,3 +263,4 @@ def missing_num(numbers):
 # prime number
 # strcpy
 # strcmp
+# strlen
