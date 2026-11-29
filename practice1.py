@@ -260,3 +260,4 @@ def missing_num(numbers):
 # if
 # not
 # nor
+# prime number
