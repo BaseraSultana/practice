@@ -265,3 +265,5 @@ def missing_num(numbers):
 # strcmp
 # strlen
 # strcat
+# {
+# name
