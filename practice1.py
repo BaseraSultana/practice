@@ -284,3 +284,4 @@ def missing_num(numbers):
 # marks
 # grade
 # teacher
+# average
