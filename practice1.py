@@ -286,3 +286,4 @@ def missing_num(numbers):
 # teacher
 # average
 # cgpa
+# percentage
