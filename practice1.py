@@ -298,3 +298,4 @@ def missing_num(numbers):
 # graphics
 # programming
 # design
+# algorithm
