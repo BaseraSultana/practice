@@ -301,3 +301,4 @@ def missing_num(numbers):
 # algorithm
 # evs
 # urdu
+# hindi
