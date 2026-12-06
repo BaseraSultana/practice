@@ -307,3 +307,4 @@ def missing_num(numbers):
 # civics
 # economics
 # political science
+# sociology
