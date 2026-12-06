@@ -303,4 +303,6 @@ def missing_num(numbers):
 # urdu
 # hindi
 # history
-#geography
+# geography
+# civics
+# economics
