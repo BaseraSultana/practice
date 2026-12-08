@@ -317,3 +317,4 @@ def missing_num(numbers):
 # marketing
 # entrepreneurship
 # BEEE
+# humanties
