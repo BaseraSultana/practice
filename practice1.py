@@ -318,3 +318,4 @@ def missing_num(numbers):
 # entrepreneurship
 # BEEE
 # humanties
+# arts
