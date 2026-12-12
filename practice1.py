@@ -272,23 +272,3 @@ def missing_num(numbers):
 # city
 # roll no
 # id
-# school
-# college
-# university
-# software
-# hardware
-# computer
-# semester
-# signature
-# subject
-# marks
-# grade
-# teacher
-# average
-# cgpa
-# percentage
-# english
-# uhv
-# maths
-# chemistry
-# physics
