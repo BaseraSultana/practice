@@ -226,24 +226,3 @@ def missing_num(numbers):
 #         print(False)
 
 # are_anagrams("listen", "silent")
-# class
-# pointer
-# function
-# string
-# prototype
-# array
-# palindrome
-# binary search
-# linear search
-# armstrong number
-# fibonacci series
-# bubble sort
-# structure
-# union
-# area
-# circumference
-# recursion
-# addition
-# subtraction
-# multiplication
-# division
