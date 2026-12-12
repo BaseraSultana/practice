@@ -292,26 +292,3 @@ def missing_num(numbers):
 # maths
 # chemistry
 # physics
-# zoology
-# botany
-# biology
-# graphics
-# programming
-# design
-# algorithm
-# evs
-# urdu
-# hindi
-# history
-# geography
-# civics
-# economics
-# political science
-# sociology
-# accounts
-# psychology
-# commerce
-# business
-# finance
-# management
-# marketing
