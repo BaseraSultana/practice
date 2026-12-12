@@ -315,10 +315,3 @@ def missing_num(numbers):
 # finance
 # management
 # marketing
-# entrepreneurship
-# BEEE
-# humanties
-# arts
-# artificial intelligence
-# machine learning
-# data science
