@@ -247,28 +247,3 @@ def missing_num(numbers):
 # subtraction
 # multiplication
 # division
-# modulus
-# exponential
-# floor division
-# factorial
-# student
-# patient
-# asterisk
-# comment
-# or
-# and
-# if
-# not
-# nor
-# prime number
-# strcpy
-# strcmp
-# strlen
-# strcat
-# {
-# name
-# age
-# course
-# city
-# roll no
-# id
