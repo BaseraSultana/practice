@@ -140,9 +140,3 @@
 # print(add_item("apple"))
 # print(add_item("banana"))
 # print(add_item("orange"))
-# paper1
-# paper2
-# paper3
-# paper4
-# paper5
-# paper6
