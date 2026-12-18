@@ -140,9 +140,3 @@
 # print(add_item("apple"))
 # print(add_item("banana"))
 # print(add_item("orange"))
-# bubble sort
-# 1D array
-# 2D array
-# 3D array
-# list
-# tuple
