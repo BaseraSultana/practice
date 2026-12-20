@@ -226,12 +226,61 @@
 #         print(False)
 
 # are_anagrams("listen", "silent")
-number = input("Enter a number: ").strip()
-if number == "":
-    print("No input")
-else:
-    number = int(number)
+# --------------------------------------------cb--------------------------------------------
+# number = input("Enter a number: ").strip()
+# if not number:
+#     print("No input")
+# else:
+#     number = int(number)
+#     if number % 2 == 0:
+#         print("Number is even")
+#     else:
+#         print("Number is odd")
+
+# word = input("Enter a word: ").strip()
+# if not word:
+#     print("No input.")
+# else:
+#     count = 0
+#     for i in word:
+#         if i in "a,e,i,o,u":
+#             count += 1
+#     print(f"Number of vowels in the words : {count}")
+
+def prime(number):
+    if number < 2:
+        print("Not prime")
+        return
+
+    if number == 2:
+        print("Is prime")
+        return
+
     if number % 2 == 0:
-        print("Number is even")
-    else:
-        print("Number is odd")
+        print("Not prime")
+        return
+
+    for i in range(3, int(number ** 0.5) + 1, 2):
+        if number % i == 0:
+            print("Not prime")
+            return
+
+    print("Is prime")
+
+
+while True:
+    number = input("Enter a number: ").strip()
+    if not number:
+        print("No input")
+        continue
+
+    try:
+        number_float = float(number)
+        if not number_float.is_integer():
+            print("Please enter a whole number!")
+            continue
+        number = int(number_float)
+        prime(number)
+        break
+    except ValueError:
+        print("Please enter a valid number!")
