@@ -247,26 +247,6 @@
 #             count += 1
 #     print(f"Number of vowels in the words : {count}")
 
-def prime(number):
-    if int(number) < 2:
-        print("Not prime")
-        return
-
-    if number == 2:
-        print("Is prime")
-        return
-
-    if number % 2 == 0:
-        print("Not prime")
-        return
-
-    for i in range(3, int(number ** 0.5) + 1, 2):
-        if number % i == 0:
-            print("Not prime")
-            return
-
-    print("Is prime")
-
 
 # while True:
 #     number = input("Enter a number: ").strip()
@@ -285,17 +265,17 @@ def prime(number):
 #     except ValueError:
 #         print("Please enter a valid number!")
 # or
-while True:
-    number = input("Enter a number: ").strip()
-    if not number:
-        print("No input")
-        continue
-    try:
-        number_float = float(number)
-        if number_float.is_integer():
-            prime(number)
-            break
-        else:
-            print("Enter a whole number!")
-    except ValueError:
-        print("Enter a valid input.")
+# while True:
+#     number = input("Enter a number: ").strip()
+#     if not number:
+#         print("No input")
+#         continue
+#     try:
+#         number_float = float(number)
+#         if number_float.is_integer():
+#             prime(number)
+#             break
+#         else:
+#             print("Enter a whole number!")
+#     except ValueError:
+#         print("Enter a valid input.")
