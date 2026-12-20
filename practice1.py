@@ -182,23 +182,23 @@
 # move_zeroes([0, 1, 0, 3, 12])
 
 # FIND THE MISSING NUMBER
-def missing_num(numbers):
-    diff1 = numbers[1]-numbers[0]
-    diff2 = numbers[len(numbers)-1] - numbers[len(numbers)-2]
-    diff3 = numbers[len(numbers)-3] - numbers[len(numbers)-4]
-    # diff4 = numbers[len(numbers)-2] - numbers[len(numbers)-3]
-    if diff1 == diff2:
-        diff1 = diff2
-    if diff2 == diff3:
-        diff1 = diff2
-    if diff3 == diff1:
-        diff1 = diff3
-    # elif diff2 == diff4:
-    #     diff1 = diff4
+# def missing_num(numbers):
+#     diff1 = numbers[1]-numbers[0]
+#     diff2 = numbers[len(numbers)-1] - numbers[len(numbers)-2]
+#     diff3 = numbers[len(numbers)-3] - numbers[len(numbers)-4]
+#     # diff4 = numbers[len(numbers)-2] - numbers[len(numbers)-3]
+#     if diff1 == diff2:
+#         diff1 = diff2
+#     if diff2 == diff3:
+#         diff1 = diff2
+#     if diff3 == diff1:
+#         diff1 = diff3
+#     # elif diff2 == diff4:
+#     #     diff1 = diff4
 
-    for num in range(numbers[0], numbers[len(numbers)-1]+1, diff1):
-        if num not in numbers:
-            print(num)
+#     for num in range(numbers[0], numbers[len(numbers)-1]+1, diff1):
+#         if num not in numbers:
+#             print(num)
 
 
 # missing_num([3, 5, 7, 9, 13])
@@ -219,10 +219,19 @@ def missing_num(numbers):
 #     else:
 #         print(False)
 
-  #  ANOTHER WAY TO CHECK ANAGRAMS
+#  ANOTHER WAY TO CHECK ANAGRAMS
 #     if sorted(str1.lower()) == sorted(str2.lower()):
 #         print(True)
 #     else:
 #         print(False)
 
 # are_anagrams("listen", "silent")
+number = input("Enter a number: ").strip()
+if number == "":
+    print("No input")
+else:
+    number = int(number)
+    if number % 2 == 0:
+        print("Number is even")
+    else:
+        print("Number is odd")
