@@ -140,4 +140,18 @@
 # print(add_item("apple"))
 # print(add_item("banana"))
 # print(add_item("orange"))
-#
+
+# questionnnn
+# numbers = [1, 2, 2, 3, 3, 3, 4]
+# frequency = {}
+
+# for num in numbers:
+#     frequency[num] += 1
+
+# print(frequency)
+# answerrrr
+# frequency = dict.fromkeys(numbers, 0)
+# for num in numbers:
+#     frequency[num] += 1
+
+# print(frequency)

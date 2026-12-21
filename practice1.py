@@ -308,9 +308,16 @@ students = {
     "Sara": 91,
     "Zoya": 64
 }
-print(students.keys())
-max(students.values()
-
+print("Student names:", students.keys())
+highest = max(students.values())
+for name, marks in students.items():
+    if marks > 75:
+        print("Students who scored above 75: ", name, marks)
+    if marks == highest:
+        print("Student with highest marks:", name, marks)
+total = sum(students.values())
+average = total/len(students)
+print("Average marks:", average)
 # - Display all student names.
 # - Find the student with the highest marks.
 # - Calculate the average marks.
