@@ -301,3 +301,17 @@
 # numbers = [12, 45, 23, 67, 45, 89, 34]
 # numbers.sort()
 # print(numbers[len(numbers)-2])
+
+students = {
+    "Aisha": 85,
+    "Rahul": 72,
+    "Sara": 91,
+    "Zoya": 64
+}
+print(students.keys())
+print(max(students.values()))
+
+# - Display all student names.
+# - Find the student with the highest marks.
+# - Calculate the average marks.
+# - Display students who scored above 75.
