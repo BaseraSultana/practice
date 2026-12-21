@@ -279,3 +279,12 @@
 #             print("Enter a whole number!")
 #     except ValueError:
 #         print("Enter a valid input.")
+
+numbers = [2, 4, 2, 6, 4, 8, 10, 8]
+unique = []
+for i in numbers:
+    if i in unique:
+        continue
+    else:
+        unique.append(i)
+print(unique)
