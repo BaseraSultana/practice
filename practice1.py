@@ -289,11 +289,15 @@
 #         unique.append(i)
 # print(unique)
 
-words = ["apple", "banana", "apple", "orange",
-         "banana", "apple"]
+# words = ["apple", "banana", "apple", "orange",
+#          "banana", "apple"]
 
-count = dict.fromkeys(words, 0)
-for word in words:
-    count[word] += 1
+# count = dict.fromkeys(words, 0)
+# for word in words:
+#     count[word] += 1
 
-print(count)
+# print(count)
+
+# numbers = [12, 45, 23, 67, 45, 89, 34]
+# numbers.sort()
+# print(numbers[len(numbers)-2])
