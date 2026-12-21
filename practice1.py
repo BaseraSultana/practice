@@ -237,7 +237,7 @@
 #     else:
 #         print("Number is odd")
 
-# word = input("Enter a word: ").strip()
+# word = input("Enter a word: ").strip().casefold()
 # if not word:
 #     print("No input.")
 # else:
@@ -280,11 +280,20 @@
 #     except ValueError:
 #         print("Enter a valid input.")
 
-numbers = [2, 4, 2, 6, 4, 8, 10, 8]
-unique = []
-for i in numbers:
-    if i in unique:
-        continue
-    else:
-        unique.append(i)
-print(unique)
+# numbers = [2, 4, 2, 6, 4, 8, 10, 8]
+# unique = []
+# for i in numbers:
+#     if i in unique:
+#         continue
+#     else:
+#         unique.append(i)
+# print(unique)
+
+words = ["apple", "banana", "apple", "orange",
+         "banana", "apple"]
+
+count = dict.fromkeys(words, 0)
+for word in words:
+    count[word] += 1
+
+print(count)
