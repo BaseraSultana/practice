@@ -309,7 +309,7 @@ students = {
     "Zoya": 64
 }
 print(students.keys())
-print(max(students.values()))
+max(students.values()
 
 # - Display all student names.
 # - Find the student with the highest marks.
