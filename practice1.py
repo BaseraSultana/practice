@@ -337,6 +337,8 @@ total = 0
 for emp_list in employees.values():
     total += len(emp_list)
 print("Total employees: ", total)
+for department, emp_list in employees.items():
+    print("Department:", department, "\nCount:", len(emp_list))
 # 1. Display all departments.
 # 2. Display all employees in the IT department.
 # 3. Count the total number of employees across all departments.
