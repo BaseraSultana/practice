@@ -323,24 +323,25 @@
 # - Calculate the average marks.
 # - Display students who scored above 75.
 
-employees = {
-    "IT": ["Aisha", "Rahul", "Zoya"],
-    "HR": ["Sara", "Ahmed"],
-    "Finance": ["Ali", "Fatima"]
-}
-# print("all departments: ", list(employees.keys()))
-# for department in employees:
-#     print(department)
-print(employees["IT"])
-print(len(employees["IT"])+len(employees["HR"])+len(employees["Finance"]))
-total = 0
-for emp_list in employees.values():
-    total += len(emp_list)
-print("Total employees: ", total)
-for department, emp_list in employees.items():
-    print("Department:", department, "\nCount:", len(emp_list))
+# employees = {
+#     "IT": ["Aisha", "Rahul", "Zoya"],
+#     "HR": ["Sara", "Ahmed"],
+#     "Finance": ["Ali", "Fatima"]
+# }
 # 1. Display all departments.
 # 2. Display all employees in the IT department.
 # 3. Count the total number of employees across all departments.
 # 4. Display each department with its employee count.
 # Think about: How will you access each list inside the dictionary?
+
+# 1. print("all departments: ", list(employees.keys()))
+# for department in employees:
+#     print(department)
+# 2. print(employees["IT"])
+# 3. print(len(employees["IT"])+len(employees["HR"])+len(employees["Finance"]))
+# total = 0
+# for emp_list in employees.values():
+#     total += len(emp_list)
+# print("Total employees: ", total)
+# 4. for department, emp_list in employees.items():
+#     print("Department:", department, "\nCount:", len(emp_list))
