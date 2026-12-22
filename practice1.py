@@ -332,7 +332,11 @@ employees = {
 # for department in employees:
 #     print(department)
 print(employees["IT"])
-
+print(len(employees["IT"])+len(employees["HR"])+len(employees["Finance"]))
+total = 0
+for emp_list in employees.values():
+    total += len(emp_list)
+print("Total employees: ", total)
 # 1. Display all departments.
 # 2. Display all employees in the IT department.
 # 3. Count the total number of employees across all departments.
