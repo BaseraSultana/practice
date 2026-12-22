@@ -329,9 +329,10 @@ employees = {
     "Finance": ["Ali", "Fatima"]
 }
 # print("all departments: ", list(employees.keys()))
-for department in employees:
-    print(department)
-print()
+# for department in employees:
+#     print(department)
+print(employees["IT"])
+
 # 1. Display all departments.
 # 2. Display all employees in the IT department.
 # 3. Count the total number of employees across all departments.
