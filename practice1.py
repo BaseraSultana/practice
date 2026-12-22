@@ -302,23 +302,38 @@
 # numbers.sort()
 # print(numbers[len(numbers)-2])
 
-students = {
-    "Aisha": 85,
-    "Rahul": 72,
-    "Sara": 91,
-    "Zoya": 64
-}
-print("Student names:", students.keys())
-highest = max(students.values())
-for name, marks in students.items():
-    if marks > 75:
-        print("Students who scored above 75: ", name, marks)
-    if marks == highest:
-        print("Student with highest marks:", name, marks)
-total = sum(students.values())
-average = total/len(students)
-print("Average marks:", average)
+# students = {
+#     "Aisha": 85,
+#     "Rahul": 72,
+#     "Sara": 91,
+#     "Zoya": 64
+# }
+# print("Student names:", students.keys())
+# highest = max(students.values())
+# for name, marks in students.items():
+#     if marks > 75:
+#         print("Students who scored above 75: ", name, marks)
+#     if marks == highest:
+#         print("Student with highest marks:", name, marks)
+# total = sum(students.values())
+# average = total/len(students)
+# print("Average marks:", average)
 # - Display all student names.
 # - Find the student with the highest marks.
 # - Calculate the average marks.
 # - Display students who scored above 75.
+
+employees = {
+    "IT": ["Aisha", "Rahul", "Zoya"],
+    "HR": ["Sara", "Ahmed"],
+    "Finance": ["Ali", "Fatima"]
+}
+# print("all departments: ", list(employees.keys()))
+for department in employees:
+    print(department)
+print()
+# 1. Display all departments.
+# 2. Display all employees in the IT department.
+# 3. Count the total number of employees across all departments.
+# 4. Display each department with its employee count.
+# Think about: How will you access each list inside the dictionary?
