@@ -362,6 +362,12 @@ total = 0
 for stock in products:
     total += stock["stock"]
 print(total)
+largest = 0
+for product in products:
+    if product["stock"] > largest:
+        largest = product["stock"]
+print(largest)
+
 # 1. Display products that are in stock.
 # 2. Display products costing more than 5000.
 # 3. Find the total number of available units.
