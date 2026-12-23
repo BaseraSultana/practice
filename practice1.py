@@ -352,21 +352,28 @@ products = [
     {"name": "Keyboard", "price": 1500, "stock": 8},
     {"name": "Monitor", "price": 12000, "stock": 3}
 ]
+# for product in products:
+#     if product["stock"] > 0:
+#         print("Products in stock: ", product["name"])
+# for product in products:
+#     if product["price"] > 500:
+#         print("Product costing more than 500 :", product["name"])
+# total = 0
+# for stock in products:
+#     total += stock["stock"]
+
+# or
+# total = sum(product["stock"] for product in products)
+# print(total)
+# sample question largest = 0
+# for product in products:
+#     if product["stock"] > largest:
+#         largest = product["stock"]
+expensive = max(product["price"] for product in products)
 for product in products:
-    if product["stock"] > 0:
-        print("Products in stock: ", product["name"])
-for product in products:
-    if product["price"] > 500:
-        print("Product costing more than 500 :", product["name"])
-total = 0
-for stock in products:
-    total += stock["stock"]
-print(total)
-largest = 0
-for product in products:
-    if product["stock"] > largest:
-        largest = product["stock"]
-print(largest)
+    if product["price"] == expensive:
+        print("Most expensive product: ", product["name"])
+
 
 # 1. Display products that are in stock.
 # 2. Display products costing more than 5000.
