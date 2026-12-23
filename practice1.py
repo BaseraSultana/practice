@@ -345,3 +345,19 @@
 # print("Total employees: ", total)
 # 4. for department, emp_list in employees.items():
 #     print("Department:", department, "\nCount:", len(emp_list))
+
+products = [
+    {"name": "Laptop", "price": 50000, "stock": 5},
+    {"name": "Mouse", "price": 800, "stock": 0},
+    {"name": "Keyboard", "price": 1500, "stock": 8},
+    {"name": "Monitor", "price": 12000, "stock": 3}
+]
+for product in products:
+    if product["stock"] > 0:
+        print("Products in stock: ", product["name"])
+for product in products
+# 1. Display products that are in stock.
+# 2. Display products costing more than 5000.
+# 3. Find the total number of available units.
+# 4. Find the most expensive product.
+# Think about: Why is a list of dictionaries useful here?
