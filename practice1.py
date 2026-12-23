@@ -358,6 +358,10 @@ for product in products:
 for product in products:
     if product["price"] > 500:
         print("Product costing more than 500 :", product["name"])
+total = 0
+for stock in products:
+    total += stock["stock"]
+print(total)
 # 1. Display products that are in stock.
 # 2. Display products costing more than 5000.
 # 3. Find the total number of available units.
