@@ -395,11 +395,11 @@ orders = [
         ]
     }
 ]
-Build two functions:
+# Build two functions:
 
-Function 1: calculate_order_total(order)
+# Function 1: calculate_order_total(order)
 
-It should calculate the total cost of one customer's order.
-Function 2: calculate_all_orders(orders)
+# It should calculate the total cost of one customer's order.
+# Function 2: calculate_all_orders(orders)
 
-It should calculate the combined cost of all orders.
+# It should calculate the combined cost of all orders.
