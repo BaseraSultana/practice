@@ -378,3 +378,20 @@
 # for product in products:
 #     if product["price"] == expensive:
 #         print("Most expensive product: ", product["name"])
+
+orders = [
+    {
+        "customer": "Aisha",
+        "items": [
+            {"name": "Pen", "qty": 2, "price": 10},
+            {"name": "Book", "qty": 3, "price": 50}
+        ]
+    },
+    {
+        "customer": "Rahul",
+        "items": [
+            {"name": "Bag", "qty": 1, "price": 500},
+            {"name": "Pen", "qty": 5, "price": 10}
+        ]
+    }
+]
