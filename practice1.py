@@ -395,6 +395,11 @@ orders = [
         ]
     }
 ]
+
+
+def calculate_order_total(order):
+    total = sum(order["items"]["price"] for order in orders)
+
 # Build two functions:
 
 # Function 1: calculate_order_total(order)
