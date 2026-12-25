@@ -398,8 +398,20 @@ orders = [
 
 
 def calculate_order_total(order):
-    total = sum(order["items"]["price"] for order in orders)
+    """Calculate the total cost of a customer's order."""
+    return sum(item["qty"] * item["price"] for item in order["items"])
 
+
+for order in orders:
+    print(order["customer"], ":", calculate_order_total(order))
+
+
+def calculate_all_orders(orders):
+    """Calculate the combined cost of all customer orders."""
+    return sum(calculate_order_total(order) for order in orders)
+
+
+print("Total cost of all orders: ", calculate_all_orders(orders))
 # Build two functions:
 
 # Function 1: calculate_order_total(order)
