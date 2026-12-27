@@ -159,19 +159,19 @@
 # Someone wrote this function to collect employee names:
 
 
-def get_employee_names(employees):
-    names = []
+# def get_employee_names(employees):
+#     names = []
 
-    for employee in employees:
-        names.append(employee["name"])
+#     for employee in employees:
+#         names.append(employee["name"])
 
-    return names
+#     return names
 
 
-employees = [
-    {"name": "Aisha"},
-    {"name": "Rahul"},
-    {"name": "Sara"}
-]
-result = get_employee_names(employees)
-print(result)
+# employees = [
+#     {"name": "Aisha"},
+#     {"name": "Rahul"},
+#     {"name": "Sara"}
+# ]
+# result = get_employee_names(employees)
+# print(result)
