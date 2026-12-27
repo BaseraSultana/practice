@@ -157,8 +157,6 @@
 # print(frequency)
 
 # Someone wrote this function to collect employee names:
-
-
 # def get_employee_names(employees):
 #     names = []
 
@@ -166,7 +164,6 @@
 #         names.append(employee["name"])
 
 #     return names
-
 
 # employees = [
 #     {"name": "Aisha"},
