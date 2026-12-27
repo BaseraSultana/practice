@@ -427,22 +427,22 @@
 # Test it using the products from Challenge 2.
 
 # Important: Don't modify the original list.
-products_list = [
-    {"name": "Laptop", "price": 50000, "stock": 5},
-    {"name": "Mouse", "price": 800, "stock": 0},
-    {"name": "Keyboard", "price": 1500, "stock": 8},
-    {"name": "Monitor", "price": 12000, "stock": 3}
-]
+# products_list = [
+#     {"name": "Laptop", "price": 50000, "stock": 5},
+#     {"name": "Mouse", "price": 800, "stock": 0},
+#     {"name": "Keyboard", "price": 1500, "stock": 8},
+#     {"name": "Monitor", "price": 12000, "stock": 3}
+# ]
 
 
-def filter_products(products, max_price):
-    """Return products whose price is less than or equal to max_price."""
-    new = []
-    for product in products:
-        if product["price"] <= max_price:
-            new.append(product)
-    return new
+# def filter_products(products, max_price):
+#     """Return products whose price is less than or equal to max_price."""
+#     new = []
+#     for product in products:
+#         if product["price"] <= max_price:
+#             new.append(product)
+#     return new
 
 
-print("List of products whose price is less than or equal to max price: ",
-      filter_products(products_list, 13000))
+# print("List of products whose price is less than or equal to max price: ",
+#       filter_products(products_list, 13000))
