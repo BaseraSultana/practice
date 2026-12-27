@@ -379,44 +379,70 @@
 #     if product["price"] == expensive:
 #         print("Most expensive product: ", product["name"])
 
-orders = [
-    {
-        "customer": "Aisha",
-        "items": [
-            {"name": "Pen", "qty": 2, "price": 10},
-            {"name": "Book", "qty": 3, "price": 50}
-        ]
-    },
-    {
-        "customer": "Rahul",
-        "items": [
-            {"name": "Bag", "qty": 1, "price": 500},
-            {"name": "Pen", "qty": 5, "price": 10}
-        ]
-    }
+# orders = [
+#     {
+#         "customer": "Aisha",
+#         "items": [
+#             {"name": "Pen", "qty": 2, "price": 10},
+#             {"name": "Book", "qty": 3, "price": 50}
+#         ]
+#     },
+#     {
+#         "customer": "Rahul",
+#         "items": [
+#             {"name": "Bag", "qty": 1, "price": 500},
+#             {"name": "Pen", "qty": 5, "price": 10}
+#         ]
+#     }
+# ]
+# Build two functions:
+# Function 1: calculate_order_total(order)
+# It should calculate the total cost of one customer's order.
+# Function 2: calculate_all_orders(orders)
+# It should calculate the combined cost of all orders.
+
+
+# def calculate_order_total(order):
+#     """Calculate the total cost of a customer's order."""
+#     return sum(item["qty"] * item["price"] for item in order["items"])
+
+
+# for order in orders:
+#     print(order["customer"], "'s order :", calculate_order_total(order))
+
+
+# def calculate_all_orders(order_list):
+#     """Calculate the combined cost of all customer orders."""
+#     return sum(calculate_order_total(order) for order in order_list)
+
+
+# print("Total cost of all orders: ", calculate_all_orders(orders))
+
+# question
+# Your logic
+# It should receive a list of product dictionaries and a maximum price.
+
+# Return a new list containing only products whose price is less than or equal to max_price.
+
+# Test it using the products from Challenge 2.
+
+# Important: Don't modify the original list.
+products_list = [
+    {"name": "Laptop", "price": 50000, "stock": 5},
+    {"name": "Mouse", "price": 800, "stock": 0},
+    {"name": "Keyboard", "price": 1500, "stock": 8},
+    {"name": "Monitor", "price": 12000, "stock": 3}
 ]
 
 
-def calculate_order_total(order):
-    """Calculate the total cost of a customer's order."""
-    return sum(item["qty"] * item["price"] for item in order["items"])
+def filter_products(products, max_price):
+    """Return products whose price is less than or equal to max_price."""
+    new = []
+    for product in products:
+        if product["price"] <= max_price:
+            new.append(product)
+    return new
 
 
-for order in orders:
-    print(order["customer"], ":", calculate_order_total(order))
-
-
-def calculate_all_orders(orders):
-    """Calculate the combined cost of all customer orders."""
-    return sum(calculate_order_total(order) for order in orders)
-
-
-print("Total cost of all orders: ", calculate_all_orders(orders))
-# Build two functions:
-
-# Function 1: calculate_order_total(order)
-
-# It should calculate the total cost of one customer's order.
-# Function 2: calculate_all_orders(orders)
-
-# It should calculate the combined cost of all orders.
+print("List of products whose price is less than or equal to max price: ",
+      filter_products(products_list, 13000))
